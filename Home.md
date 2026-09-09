@@ -8,3 +8,5 @@ Main program parser.
 Multiple threads searching for nodes.
 ## Serialization
 Messages must be serialized before being sent (you're sending bytes, not structs), and deserialized when received (you receive bytes, but you need structs).
+## Logging
+Need to keep the user up-to-date with what the program is doing
