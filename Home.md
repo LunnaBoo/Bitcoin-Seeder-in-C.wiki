@@ -1,8 +1,8 @@
 # Backlog
 ## Parser
 Main program parser.
-
 ## DNS server
+- Must reply only by its host name
 ## Database (SQlite?)
 ## Crawler
 Multiple threads searching for nodes.
