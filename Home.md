@@ -1,6 +1,10 @@
 # Backlog
 ## Parser
+Main program parser.
+
 ## DNS server
 ## Database (SQlite?)
 ## Crawler
+Multiple threads searching for nodes.
 ## Serialization
+Messages must be serialized before being sent (you're sending bytes, not structs), and deserialized when received (you receive bytes, but you need structs).
