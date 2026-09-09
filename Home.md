@@ -2,7 +2,7 @@
 ## Parser
 Main program parser.
 ## DNS server
-- Must reply only by its host name
+- Must reply only by its host name and explicitly refuse connections with different query names.
 ## Database (SQlite?)
 ## Crawler
 Multiple threads searching for nodes.
