@@ -1,3 +1,7 @@
+# Rules
+- *Read bitcoin.cpp + db.cpp + dns.cpp as your behavior spec.*
+- Always pass arguments by reference (avoid local copies)
+
 # Backlog
 ## Parser
 Main program parser.
