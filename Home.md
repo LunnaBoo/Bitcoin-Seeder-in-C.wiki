@@ -1,12 +1,15 @@
 # Rules
 - *Read bitcoin.cpp + db.cpp + dns.cpp as your behavior spec.*
 - Always pass arguments by reference (avoid local copies)
+- Build self-contained modules; if responsibilities are well distributed, there is no need for \ 
+module A to know about module B. Let Main glue them all together.
 
 # Structs
 
-# Backlog
-## Parser
-Main program parser.
+# Modules
+## Main
+Responsible for gluing all modules together. It parses command line arguments and orchestrates the program by making \
+modules communicate with each other through it.
 ## DNS server
 The DNS server is UDP (dns.cpp:406). \
 - Must reply only by its host name and explicitly refuse connections with different query names.
