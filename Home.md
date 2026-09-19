@@ -1,6 +1,8 @@
+# To-do
+- Implement var_int before sending getaddr messages.
+
 # Rules
 - *Read bitcoin.cpp + db.cpp + dns.cpp as your behavior spec.*
-- Always pass arguments by reference (avoid local copies)
 - Build self-contained modules; if responsibilities are well distributed, there is no need for \ 
 module A to know about module B. Write a .c/.h pair for each module and let Main glue them all together.
 
